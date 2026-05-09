@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product | Shivsutra</title>
+  <meta name="description" content="Product details for a Shivsutra limited drop item." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Teko:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">S</span>
+      <span class="brand-text">Shivsutra</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="creator-hub.html">Creator Hub</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="page-main product-page">
+    <section class="section product-layout section-reveal">
+      <div class="product-gallery">
+        <img src="assets/tshirt.png" alt="Main product image" loading="eager" />
+        <div class="thumb-row">
+          <img src="assets/hoodie.png" alt="Product side" loading="lazy" />
+          <img src="IMG_5853 Background Removed.png" alt="Product back" loading="lazy" />
+        </div>
+      </div>
+      <div class="product-info">
+        <p class="eyebrow">Limited Drop 01</p>
+        <h1>Speak Truth Tee</h1>
+        <p class="price">Rs. 1,399</p>
+        <p>
+          Designed for voices that reject silence. This graphic was inspired by a video on public discourse and courage.
+          Clean cut, premium cotton, and a statement you can wear anywhere.
+        </p>
+        <label for="size">Size</label>
+        <select id="size">
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <button class="btn btn-primary">Add to Cart</button>
+        <div class="qr-box">
+          <h3>Scan to Watch the Message</h3>
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://www.youtube.com/@ShubhamSahu-22/videos" alt="QR to related video" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-reveal">
+      <h2>Story Behind This Design</h2>
+      <p>
+        This design emerged from conversations around youth agency and civic responsibility. The typography reflects urgency,
+        while the composition symbolizes collective motion. It is made to spark discussion wherever it is seen.
+      </p>
+    </section>
+
+    <section class="section section-reveal">
+      <h2>Message Video</h2>
+      <div class="video-embed">
+        <a class="channel-embed-link" href="https://www.youtube.com/@ShubhamSahu-22/videos" target="_blank" rel="noopener">
+          <span>Design Inspiration</span>
+          <strong>Watch on Shubham Sahu Channel</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Shivsutra. Wear the message.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

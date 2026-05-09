@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivsutra Shop | Limited Drops</title>
+  <meta name="description" content="Shop limited drop tees and hoodies from Shivsutra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Teko:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">S</span>
+      <span class="brand-text">Shivsutra</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero section-reveal">
+      <h1>Shop Premium Tees & Shirts</h1>
+      <p>Limited drops. High-impact messaging. Street-ready essentials.</p>
+    </section>
+
+    <section class="section filters section-reveal">
+      <label>
+        Category
+        <select id="categoryFilter">
+          <option value="all">All</option>
+          <option value="tshirt">T-Shirts</option>
+          <option value="shirt">Shirts</option>
+        </select>
+      </label>
+      <label>
+        Size
+        <select id="sizeFilter">
+          <option value="all">All</option>
+          <option value="S">S</option>
+          <option value="M">M</option>
+          <option value="L">L</option>
+          <option value="XL">XL</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="section section-reveal">
+      <div class="shop-grid" id="shopGrid">
+        <article class="product-card shop-item" data-category="tshirt" data-sizes="S,M,L,XL">
+          <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80" alt="T-shirt product" loading="lazy" />
+          <div class="product-body">
+            <h3>premium t-shirt</h3>
+            <p>Rs. 1,399</p>
+            <a class="btn btn-small" href="product.html">View Product</a>
+          </div>
+        </article>
+        <article class="product-card shop-item" data-category="shirt" data-sizes="M,L,XL">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80" alt="Casual Shirt" loading="lazy" />
+          <div class="product-body">
+            <h3>Classic  Shirt</h3>
+            <p>Rs. 1,899</p>
+            <a class="btn btn-small" href="product.html">View Product</a>
+          </div>
+        </article>
+        <article class="product-card shop-item" data-category="tshirt" data-sizes="S,M,L">
+          <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=80" alt="T-shirt product" loading="lazy" />
+          <div class="product-body">
+            <h3>premium t-shirt</h3>
+            <p>Rs. 1,599</p>
+            <a class="btn btn-small" href="product.html">View Product</a>
+          </div>
+        </article>
+        <article class="product-card shop-item" data-category="shirt" data-sizes="L,XL">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Casual Denim Shirt" loading="lazy" />
+          <div class="product-body">
+            <h3>premium shoes</h3>
+            <p>Rs. 2,199</p>
+            <a class="btn btn-small" href="product.html">View Product</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Shivsutra. Limited drops. Lasting impact.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
